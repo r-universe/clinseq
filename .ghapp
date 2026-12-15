@@ -6,5 +6,5 @@
     "metadata": "read",
     "statuses": "write"
   },
-  "repositories": ["JumbleCNV"]
+  "repositories": ["Frankenplot", "JumbleCNV", "ClinSeq.r-universe.dev"]
 }
