@@ -1,4 +1,12 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/clinseq/clinseq.r-universe.dev
 	branch = HEAD
+[submodule "Frankenplot"]
+	path = Frankenplot
+	url = https://github.com/ClinSeq/Frankenplot
+	branch = main
+[submodule "JumbleCNV"]
+	path = JumbleCNV
+	url = https://github.com/ClinSeq/JumbleCNV
+	branch = main
