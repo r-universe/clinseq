@@ -1,0 +1,10 @@
+{
+  "id": 193142931,
+  "created_at": "2026-12-15T08:30:49.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["JumbleCNV"]
+}
